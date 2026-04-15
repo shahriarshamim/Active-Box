@@ -1,0 +1,96 @@
+
+
+@media (max-width: 991px){
+    .single-portfolio{
+        width: 50%;
+    }
+
+}
+.single-item.item {
+    margin: 70px auto 40px 25px
+}
+
+
+
+@media (max-width: 767px){
+
+    .banner_heading {
+        font-size: 36px;
+        line-height: 45px;
+        margin-bottom: 20px;
+    }
+
+    .banner-pra {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    
+    .single-client {
+        width: 100%;
+    }
+    .single-item.item {
+        margin: 70px auto 40px 70px;
+    }
+    p.client-pra {
+        font-size: 26px;
+        line-height: 32px;
+        margin-bottom: 22px;
+    }
+
+    p.client-bottom {
+        font-size: 13px;
+        line-height: 16px;
+    }
+    h2.subscribe-heading{
+        font-size: 21px;
+    }
+
+    a.learn_more.subscribe{
+        width: 230px;
+    }
+
+    h5.footer-contact{
+        margin-top: 22px;
+    }
+
+
+}
+
+
+
+@media (max-width: 576px){
+    .single-portfolio {
+        width: 100%;
+    }
+
+
+}
+
+
+@media (min-width: 320px) and (max-width: 640px){
+    .banner_heading {
+        font-size: 25px;
+        line-height: 36px;
+    }
+
+    .banner-pra {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .single-item.item {
+        margin: 25px auto 20px 20px;
+    }
+
+    p.client-pra {
+        font-size: 21px;
+        line-height: 26px;
+        margin-bottom: 16px;
+    }
+    p.client-bottom {
+        font-size: 13px;
+        line-height: 16px;
+    }
+
+    
+
+}
